@@ -1,10 +1,42 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stanzin7/ExtensionShield/master/frontend/public/extension-shield-logo.svg" alt="ExtensionShield logo" width="98" height="78" />
+</p>
 
-[![MasterHead](https://developers.giphy.com/branch/master/static/api-512d36c09662682717108a38bbb5c57d.gif)](https://rishavchanda.io)
+<h1 align="center">ExtensionShield</h1>
 
-<h3 align="center">About me</h3>
+<p align="center">
+  Open-source Chrome extension security scanner for analyzing <strong>Security, Privacy, and Governance</strong> risks in browser extensions.
+</p>
 
-I love engineering — building is the adventure.
-Life feels like LEGO: small pieces, sharp edges, lots of rebuilding… and eventually something real stands up.
-I work hard, stay humble, and try to lead with kindness. I protect my crew and I hold the bar high.
-Open source helped me level up fast — so when it helps me sail faster, I give back to the people who built it.
-I’m building for impact, and I’m not stopping.
+<table>
+  <tr>
+    <td valign="top" width="48%">
+
+### Overview
+- 🔎 Scan installed extensions  
+- 📊 Understand permissions and risks  
+- 🛡️ Security, Privacy, Governance scoring  
+
+### Access
+**Chrome Web Store**  
+<a href="https://chromewebstore.google.com/detail/extension-shield/lgfembekgpcfapeemgalpeefnlikpobd">Install ExtensionShield</a>
+
+**GitHub Repository**  
+<a href="https://github.com/Stanzin7/ExtensionShield">View the codebase</a>
+
+
+⭐ Star the repo to support open browser security.
+<br><br>
+
+   </td>
+   <td valign="middle" width="52%">
+     <img src="https://github.com/user-attachments/assets/fac3db57-d885-498c-a466-1464dec0fa95" alt="ExtensionShield Audit Dashboard" width="100%" />
+   </td>
+  </tr>
+</table>
+
+---
+
+## About me
+
+I'm an open-source engineer who started my journey in the Drupal community. I enjoy building systems, turning ideas into practical tools, and contributing back to the open-source ecosystem that helped me grow. My goal is to create technology that provides real value and makes the web more transparent, secure, and accessible.
