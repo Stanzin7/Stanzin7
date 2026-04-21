@@ -39,4 +39,4 @@
 
 ## About me
 
-I'm an open-source engineer who started my journey in the Drupal community. I enjoy building systems, turning ideas into practical tools, and contributing back to the open-source ecosystem that helped me grow. My goal is to create technology that provides real value and makes the web more transparent, secure, and accessible.
+I'm an open-source engineer who started my journey with Google'soc in the Drupal community. I enjoy building systems, turning ideas into practical tools, and contributing back to the open-source ecosystem that helped me grow. My goal is to create technology that provides real value and makes the web more transparent, secure, and accessible.
